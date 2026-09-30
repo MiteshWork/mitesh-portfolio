@@ -1,0 +1,6 @@
+# Standard production robots.txt for Mitesh Lathiya Portfolio
+User-agent: *
+Allow: /
+
+# Sitemap reference
+Sitemap: https://mitesh-lathiya.com/sitemap.xml
