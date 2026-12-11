@@ -159,7 +159,7 @@ export default function DigitalCore({ isMobile = false }) {
         floatIntensity={prefersReducedMotion.current ? 0 : 0.4}
       >
         {/* ================= CENTRAL ENGINE CORE ================= */}
-        
+
         {/* 1. Outer Faceted Polyhedron: Metallic dark obsidian with sharp architectural facets */}
         <mesh ref={outerCoreRef} scale={1.85}>
           <icosahedronGeometry args={[1, 0]} />
@@ -218,7 +218,7 @@ export default function DigitalCore({ isMobile = false }) {
         />
 
         {/* ================= ORBITAL RINGS & DATA PATHS ================= */}
-        
+
         {/* Ring 1: Inner inclined orbital ring with satellite node */}
         <group rotation={[Math.PI / 3.5, 0, Math.PI / 6]}>
           <group ref={ring1Ref}>
